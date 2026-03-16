@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body{
+  font-family: 'Alata', sans-serif;
+}
+
+.font-heading{
+  font-family: 'Josefin Sans', sans-serif;
+  letter-spacing: 2px;
+}
