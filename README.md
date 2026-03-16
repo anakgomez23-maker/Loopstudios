@@ -14,8 +14,8 @@ El objetivo es aplicar los conocimientos sobre **componentes de Astro**, **maque
 
 ### 🔗 Enlaces del proyecto
 
-- **Repositorio en GitHub:** 
-- **Sitio desplegado (opcional):** 
+- **Repositorio en GitHub:** https://github.com/anakgomez23-maker/Loopstudios
+- **Sitio desplegado (opcional):** https://loopstudios-phi-umber.vercel.app/
 
 ---
 
